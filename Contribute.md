@@ -1,0 +1,16 @@
+## Manual installation
+- Install nodejs Locally
+- Clone the Repo
+- Install Dependencies (npm install)
+- start the DB Locally
+    - docker run -e POSTGRES_PASSWORD=mysecretpassword -d -p 5432:5432 postgres
+    - OR Go to the neon.tech and get a new DB
+- Change the .env file and update your Database_Url
+- npx prisma migrate dev --name ""
+- npx prisma generate
+- npm run build 
+- npm run start 
+
+## Docker installation
+
+## Docker Compose installation steps
