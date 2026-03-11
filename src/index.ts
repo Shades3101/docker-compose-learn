@@ -9,11 +9,11 @@ const app = express();
 
 app.get("/", async (req, res) => {
 
-    const data = await prismaClient.user.findFirst();
+    const data = await prismaClient.user.findMany();
 
     res.json({
         message: "get endpoint",
-
+        data
     })
 })
 
