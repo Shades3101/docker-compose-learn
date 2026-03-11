@@ -3,13 +3,13 @@
 - Clone the Repo
 - Install Dependencies (npm install)
 - start the DB Locally
-    - docker run -e POSTGRES_PASSWORD=mysecretpassword -d -p 5432:5432 postgres
+    - `docker run -e POSTGRES_PASSWORD=mysecretpassword -d -p 5432:5432 postgres`
     - OR Go to the neon.tech and get a new DB
 - Change the .env file and update your Database_Url
-- npx prisma migrate dev --name ""
-- npx prisma generate
-- npm run build 
-- npm run start 
+- `npx prisma migrate dev --name "name of the migration" `
+- `npx prisma generate`
+- `npm run build` 
+- `npm run start` 
 
 ## Docker installation
 - Install Docker
